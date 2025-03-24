@@ -1,19 +1,22 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is BADANIN Roman
+## Salut ! ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) Je m'appelle BADANIN Roman
 =====================================================================================================================================
 
-Full Stack Developer | Web & Game Server Enthusiast
----------------------------------------------------
+Développeur Full Stack | Passionné par le web et les serveurs de jeux
+----------------------------------------------------------------------
 
-Développeur full stack passionné par les projets web et les serveurs de jeux. J’ai plus de 7 ans d’expérience, dont plusieurs années en tant que bénévole sur des projets communautaires comme WayOfElendil (C++, Angular, Java, Node.js). J’ai aussi travaillé dans le développement d'applications métier dans le secteur de la formation (gestion de plannings, signatures électroniques, paie...). J'aime optimiser, architecturer et déployer des solutions stables et performantes.
+Développeur full stack passionné par les projets web et les architectures de serveurs de jeux.  
+J’ai plus de 7 ans d’expérience, dont plusieurs années en tant que bénévole sur des projets communautaires comme **WayOfElendil** (C++, Angular, Java, Node.js).  
+J’ai également travaillé sur des applications métier dans le secteur de la formation (gestion des plannings, signature électronique, paie, facturation...).  
+J’aime concevoir, optimiser et déployer des solutions stables et performantes.
 
-* 🌍  I'm based in Pau, France
-* ✉️  You can contact me at [rom.badanin@gmail.com](mailto:rom.badanin@gmail.com)
-* 🚀  I'm currently working on [WayOfElendil](http://way-of-elendil.fr/)
-* 🧠  I'm learning Amélioration continue de l’architecture back-end et DevOps CI/CD
-* 🤝  I'm open to collaborating on Projets web full stack, serveurs de jeux, outils open source ou initiatives tech communautaires.
+* 🌍  Je suis basé à Pau, France  
+* ✉️  Vous pouvez me contacter à : [rom.badanin@gmail.com](mailto:rom.badanin@gmail.com)  
+* 🚀  Je travaille actuellement sur : [WayOfElendil](http://way-of-elendil.fr/)  
+* 🧠  J’approfondis mes compétences en amélioration de l’architecture back-end et DevOps CI/CD  
+* 🤝  Ouvert à collaborer sur des projets web full stack, serveurs de jeux, outils open source ou initiatives tech communautaires  
 * ⚡  Je cuisine des tapas comme je code mes APIs : avec passion et précision. 🍢💻
 
-### Skills
+### 🛠️ Compétences
 
 
 <p align="left">
